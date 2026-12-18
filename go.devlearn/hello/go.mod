@@ -1,6 +1,6 @@
 module example/hello
 
-go 1.25.2
+go 1.27.3
 
 require rsc.io/quote v1.5.2
 
